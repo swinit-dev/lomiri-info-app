@@ -1,0 +1,9 @@
+<RCC>
+    <qresource prefix="/">
+        <file>qml/Main.qml</file>
+        <file>qml/SystemInfoPage.qml</file>
+        <file>qml/DistroHeader.qml</file>
+        <file>qml/InfoSection.qml</file>
+        <file>qml/InfoRow.qml</file>
+    </qresource>
+</RCC>

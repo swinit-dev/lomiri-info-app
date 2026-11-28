@@ -1,0 +1,18 @@
+{
+    "policy_groups": [],
+    "policy_version": 20.04,
+    "read_path": [
+        "/etc/os-release",
+        "/usr/lib/os-release",
+        "/proc/cpuinfo",
+        "/proc/meminfo",
+        "/proc/device-tree/model",
+        "/sys/firmware/devicetree/base/model",
+        "/sys/devices/virtual/dmi/id/sys_vendor",
+        "/sys/devices/virtual/dmi/id/product_name",
+        "/etc/deviceinfo/",
+        "/etc/deviceinfo/**",
+        "/usr/share/pixmaps/",
+        "/usr/share/pixmaps/**"
+    ]
+}
