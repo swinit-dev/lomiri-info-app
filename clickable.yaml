@@ -1,0 +1,7 @@
+clickable_minimum_required: 8.0.0
+builder: cmake
+framework: ubuntu-sdk-20.04
+kill: lomiri-info-app
+ignore_review_errors: true
+dependencies_target:
+  - libdeviceinfo-dev

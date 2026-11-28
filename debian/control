@@ -1,0 +1,13 @@
+Source: lomiri-info-app
+Section: utils
+Priority: optional
+Maintainer: swinit <swinit.dev@gmail.com>
+Build-Depends: debhelper-compat (= 13), cmake, qtbase5-dev, qtdeclarative5-dev, libdeviceinfo-dev
+Standards-Version: 4.6.2
+
+Package: lomiri-info-app
+Architecture: any
+Depends: ${shlibs:Depends}, ${misc:Depends}, qml-module-lomiri-components, qml-module-qtquick2, qml-module-qtquick-window2
+Description: System information app for Lomiri
+ Read-only app that shows information about the operating system,
+ hardware, display and desktop environment. Independent and unofficial.
